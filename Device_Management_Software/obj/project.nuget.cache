@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Qx02Wct5uuM=",
+  "success": true,
+  "projectFilePath": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Device_Management_Software.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TanNguyen\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

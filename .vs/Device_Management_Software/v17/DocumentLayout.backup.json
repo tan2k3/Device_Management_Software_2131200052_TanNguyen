@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSE_422\\Device_Management_Software\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|d:\\cse_422\\device_management_software\\device_management_software\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|solutionrelative:device_management_software\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|d:\\cse_422\\device_management_software\\device_management_software\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|solutionrelative:device_management_software\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|d:\\cse_422\\device_management_software\\device_management_software\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|solutionrelative:device_management_software\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|d:\\cse_422\\device_management_software\\device_management_software\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|solutionrelative:device_management_software\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|d:\\cse_422\\device_management_software\\device_management_software\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|solutionrelative:device_management_software\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|d:\\cse_422\\device_management_software\\device_management_software\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|solutionrelative:device_management_software\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|d:\\cse_422\\device_management_software\\device_management_software\\services\\mockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A240333-54A5-4521-B699-3BE0E4C5B5A9}|Device_Management_Software\\Device_Management_Software.csproj|solutionrelative:device_management_software\\services\\mockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Device_Management_Software\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Device_Management_Software\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T15:35:50.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Device_Management_Software\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "Device_Management_Software\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T15:34:55.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Device_Management_Software\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "Device_Management_Software\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T15:34:32.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "Device_Management_Software\\Views\\Users\\Create.cshtml",
+              "ToolTip": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "Device_Management_Software\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T15:34:03.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "Device_Management_Software\\Views\\Users\\Index.cshtml",
+              "ToolTip": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "Device_Management_Software\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T15:32:50.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Device_Management_Software\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Device_Management_Software\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAmwEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:30:41.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MockRepository.cs",
+              "DocumentMoniker": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Services\\MockRepository.cs",
+              "RelativeDocumentMoniker": "Device_Management_Software\\Services\\MockRepository.cs",
+              "ToolTip": "D:\\CSE_422\\Device_Management_Software\\Device_Management_Software\\Services\\MockRepository.cs",
+              "RelativeToolTip": "Device_Management_Software\\Services\\MockRepository.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:29:42.811Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
